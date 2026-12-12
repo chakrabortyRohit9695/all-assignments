@@ -1,5 +1,11 @@
 # CLAUDE.md
 
+## Writing style (default rule)
+
+Write all answers in ASD-STE100 Simplified Technical English: short sentences, simple
+words, one instruction per sentence, active voice. Keep answers short and to the point.
+Use this rule always, unless the user explicitly asks for a different style.
+
 ## Long-task harness
 
 Use this harness for long or multi-step tasks in this repository. Fill the `{{...}}`
